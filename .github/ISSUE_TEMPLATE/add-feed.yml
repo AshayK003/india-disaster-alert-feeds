@@ -1,0 +1,28 @@
+name: Add / update a feed
+description: Propose an official disaster-alert source (format honesty required)
+title: "[feed] "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Source name + issuing org
+    validations:
+      required: true
+  - type: dropdown
+    id: format
+    attributes:
+      label: Real format
+      options:
+        - JSON API (tested)
+        - XML / RSS / CAP
+        - Portal with PDF bulletins
+        - App-only
+        - Email/SMS dissemination
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Verification evidence
+      description: Dated probe/download results — status codes, item counts, cadence observed.
+    validations:
+      required: true

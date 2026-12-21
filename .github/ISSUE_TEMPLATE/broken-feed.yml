@@ -1,0 +1,28 @@
+name: Report broken feed
+description: Portal moved, endpoint changed, new login wall — dated details please
+title: "[broken] "
+labels: ["bug"]
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Source + URL
+    validations:
+      required: true
+  - type: dropdown
+    id: errortype
+    attributes:
+      label: What happened
+      options:
+        - HTTP 404 / moved (new URL if known)
+        - Connection reset / timeout (say if intermittent)
+        - HTTP 403 / bot-filter (note network type)
+        - JSON schema changed (SACHET)
+        - New login/registration wall
+        - TLS/certificate problem
+  - type: textarea
+    id: details
+    attributes:
+      label: Details + date
+    validations:
+      required: true
