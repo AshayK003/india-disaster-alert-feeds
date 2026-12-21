@@ -29,7 +29,7 @@
       "access": "open GET (public website backend; be polite, cache)",
       "best_for": "The one true programmatic all-India alert feed: build location-filtered alerting on this first",
       "caveats": "Endpoint is the public website's backend rather than a versioned developer API \u2014 payload shape may change; monitor json-ok status weekly. Language of warning_message varies by issuing agency.",
-      "status": "json-ok-14",
+      "status": "json-ok-19",
       "last_checked": "2026-12-21"
     },
     {
@@ -45,7 +45,7 @@
       "access": "open portal",
       "best_for": "Authoritative state/district warning graphics behind SACHET alerts",
       "caveats": "Connection resets observed from research network (2026-12-21) \u2014 retry logic needed; no documented versioned JSON API for warnings found.",
-      "status": "reset-here",
+      "status": "http-200",
       "last_checked": "2026-12-21"
     },
     {
@@ -142,7 +142,7 @@
       "access": "open, no key (fair-use policy)",
       "best_for": "Programmatic earthquake monitoring incl. Indian region when NCS portal parsing is brittle",
       "caveats": "USGS parameters are independent estimates; pair with NCS for official India reporting. Use bbox params (minlatitude etc.) instead of parsing whole-planet feeds.",
-      "status": "json-ok-108",
+      "status": "json-ok-103",
       "last_checked": "2026-12-21"
     },
     {
