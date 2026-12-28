@@ -1,5 +1,5 @@
 {
-  "verified_on": "2026-12-21",
+  "verified_on": "2026-12-28",
   "note": "status: json-ok-N (JSON parsed, N active items at check time) | http-200 (portal up; bulletins/PDFs/maps inside) | reset-here/docs-only per-methodology. Probe cadence weekly via scripts/check_feeds.py.",
   "feeds": [
     {
@@ -29,8 +29,8 @@
       "access": "open GET (public website backend; be polite, cache)",
       "best_for": "The one true programmatic all-India alert feed: build location-filtered alerting on this first",
       "caveats": "Endpoint is the public website's backend rather than a versioned developer API \u2014 payload shape may change; monitor json-ok status weekly. Language of warning_message varies by issuing agency.",
-      "status": "json-ok-19",
-      "last_checked": "2026-12-21"
+      "status": "json-ok-32",
+      "last_checked": "2026-12-28"
     },
     {
       "name": "IMD Mausam \u2014 severe weather warnings portal",
@@ -45,8 +45,8 @@
       "access": "open portal",
       "best_for": "Authoritative state/district warning graphics behind SACHET alerts",
       "caveats": "Connection resets observed from research network (2026-12-21) \u2014 retry logic needed; no documented versioned JSON API for warnings found.",
-      "status": "http-200",
-      "last_checked": "2026-12-21"
+      "status": "reset-here",
+      "last_checked": "2026-12-28"
     },
     {
       "name": "RSMC New Delhi \u2014 tropical cyclone bulletins & advisories",
@@ -62,7 +62,7 @@
       "best_for": "Official cyclone track/intensity bulletins from the WMO-designated RSMC for the basin",
       "caveats": "PDF-first: parse at your own risk; bulletin URLs are dated (download.php?path=uploads/archive/\u2026).",
       "status": "http-200",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "CWC Flood Forecasting & FloodWatch India",
@@ -78,7 +78,7 @@
       "best_for": "Official river water levels & flood forecasts by station/basin",
       "caveats": "Machine access beyond the app/portal is undocumented; community scrapers exist but break with portal changes. Also see Reservoir Level bulletin on cwc.gov.in.",
       "status": "http-401",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "INCOIS Ocean State Forecast (OSF)",
@@ -94,7 +94,7 @@
       "best_for": "Wave/wind safety for fishers and coastal ops along Indian coasts",
       "caveats": "Old portal URL /portal/osf/osf.jsp now 404s \u2014 use /site/forecast.jsp. Products are graphics/bulletins, not a tidy API.",
       "status": "http-200",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "INCOIS Tsunami Early Warning Centre (TEWS)",
@@ -110,7 +110,7 @@
       "best_for": "Official tsunami threat bulletins for the Indian Ocean region",
       "caveats": "Cert-chain verification failed from research network on 2026-12-21 (probe falls back to main INCOIS site); treat as last-resort channel \u2014 SACHET also carries tsunami alerts when issued.",
       "status": "reset-here",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "IMD/NCS seismology \u2014 earthquake reports",
@@ -126,7 +126,7 @@
       "best_for": "Authoritative India-region earthquake parameters from the national network",
       "caveats": "Server requires legacy TLS renegotiation \u2014 some modern HTTP clients fail the handshake (workaround: enable OP_LEGACY_SERVER_CONNECT in Python ssl).",
       "status": "http-200",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     },
     {
       "name": "USGS Earthquake Catalog API (global alternative)",
@@ -142,8 +142,8 @@
       "access": "open, no key (fair-use policy)",
       "best_for": "Programmatic earthquake monitoring incl. Indian region when NCS portal parsing is brittle",
       "caveats": "USGS parameters are independent estimates; pair with NCS for official India reporting. Use bbox params (minlatitude etc.) instead of parsing whole-planet feeds.",
-      "status": "json-ok-103",
-      "last_checked": "2026-12-21"
+      "status": "json-ok-93",
+      "last_checked": "2026-12-28"
     },
     {
       "name": "IMD Agromet \u2014 district-level agrometeorological advisories",
@@ -159,7 +159,7 @@
       "best_for": "Farmer-facing advisories bundled with district forecasts",
       "caveats": "DNS resolution failed from research network on 2026-12-21; advisory distribution is fragmented across university centres \u2014 verify your state's channel.",
       "status": "reset-here",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-28"
     }
   ]
 }
